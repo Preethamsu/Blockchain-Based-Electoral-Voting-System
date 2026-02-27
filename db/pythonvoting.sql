@@ -1,0 +1,1 @@
+UPDATE pythonvoting.voter SET voted='NO'
